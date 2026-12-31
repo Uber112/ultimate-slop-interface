@@ -1,0 +1,88 @@
+.pf2e-rune-browser {
+  --rb-bg: #191c20; --rb-panel: #22262b; --rb-line: #3b4047;
+  --rb-text: #f0ebe2; --rb-muted: #b2b2b1; --rb-gold: #dfba79;
+  color: var(--rb-text); min-width: 560px; min-height: 440px;
+  font: 14px/1.45 var(--font-body, sans-serif);
+}
+.pf2e-rune-browser > .window-header {
+  flex: 0 0 34px; min-height: 34px; height: 34px; padding: 0 7px;
+  font-size: 14px; line-height: 1;
+}
+.pf2e-rune-browser > .window-header .window-title {
+  margin: 0; font-size: 16px; line-height: 32px; text-align: left;
+}
+.pf2e-rune-browser > .window-header button {
+  width: 28px; min-width: 28px; height: 28px; min-height: 28px;
+  margin: 0 2px; padding: 0; line-height: 28px;
+}
+.pf2e-rune-browser > .window-header button i,
+.pf2e-rune-browser > .window-header button::before { font-size: 14px; line-height: 1; }
+.pf2e-rune-browser .window-content { padding: 0; overflow: hidden; background: var(--rb-bg); color: var(--rb-text); }
+.pf2e-rune-browser .rb-shell { height: 100%; min-height: 0; display: flex; flex-direction: column; }
+.pf2e-rune-browser * { box-sizing: border-box; }
+.pf2e-rune-browser h2, .pf2e-rune-browser h3 { color: var(--rb-text); border: 0; margin: 0; text-shadow: none; font-family: inherit; }
+.pf2e-rune-browser h2 { font-size: 24px; font-weight: 650; }
+.pf2e-rune-browser h3 { font-size: 15px; margin: 22px 0 10px; }
+.pf2e-rune-browser .rb-heading { display: flex; align-items: baseline; gap: 10px; min-height: 40px; padding: 9px 22px 8px; background: linear-gradient(110deg, #342723, #202327 70%); border-bottom: 1px solid var(--rb-line); }
+.pf2e-rune-browser .rb-heading strong { overflow: hidden; color: var(--rb-text); font-size: 14px; font-weight: 650; text-overflow: ellipsis; white-space: nowrap; }
+.pf2e-rune-browser .rb-heading > span { flex: 0 0 auto; color: var(--rb-gold); font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.pf2e-rune-browser .rb-eyebrow { color: var(--rb-gold); font-size: 10px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+.pf2e-rune-browser .rb-filters { display: grid; grid-template-columns: minmax(180px, 1fr) 90px 110px 130px; gap: 10px; padding: 12px 22px; border-bottom: 1px solid var(--rb-line); }
+.pf2e-rune-browser label { display: flex; flex-direction: column; gap: 5px; font-size: 11px; color: var(--rb-muted); }
+.pf2e-rune-browser input, .pf2e-rune-browser select { width: 100%; height: 34px; padding: 5px 9px; border: 1px solid #51545a; border-radius: 5px; background: #111519; color: var(--rb-text); font: inherit; font-size: 13px; }
+.pf2e-rune-browser select option { background: #202327; color: var(--rb-text); }
+.pf2e-rune-browser input::placeholder { color: #9b9c9e; }
+.pf2e-rune-browser .window-content button { cursor: pointer; font: inherit; color: var(--rb-text); }
+.pf2e-rune-browser :is(button, input, select):focus-visible { outline: 2px solid var(--rb-gold); outline-offset: 2px; box-shadow: none; }
+.pf2e-rune-browser .rb-workspace { display: grid; grid-template-columns: 42% 58%; flex: 1; min-height: 0; }
+.pf2e-rune-browser .rb-results { display: flex; flex-direction: column; border-right: 1px solid var(--rb-line); min-height: 0; min-width: 0; }
+.pf2e-rune-browser .rb-list-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 16px; border-bottom: 1px solid var(--rb-line); }
+.pf2e-rune-browser .rb-list-toolbar label { flex-direction: row; align-items: center; gap: 8px; }
+.pf2e-rune-browser .rb-list-toolbar select { width: auto; height: 29px; }
+.pf2e-rune-browser .rb-count { color: var(--rb-muted); font-size: 12px; }
+.pf2e-rune-browser .rb-list { overflow-y: auto; min-height: 0; padding: 8px; scrollbar-width: thin; }
+.pf2e-rune-browser .rb-row { display: block; width: 100%; height: auto; text-align: left; white-space: normal; background: transparent; border: 1px solid transparent; border-radius: 5px; margin: 0 0 4px; padding: 12px; box-shadow: none; line-height: 1.4; }
+.pf2e-rune-browser .rb-row:hover { background: #2b2e31; border-color: #56514a; }
+.pf2e-rune-browser .rb-row.rb-selected { background: #3b3227; border-color: #b3935e; }
+.pf2e-rune-browser .rb-row-top { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.pf2e-rune-browser .rb-row-top strong { font-size: 14px; font-weight: 600; }
+.pf2e-rune-browser .rb-equipped { font-size: 10px; color: #b2d4b1; }
+.pf2e-rune-browser .rb-row-meta { display: flex; justify-content: space-between; gap: 10px; color: var(--rb-muted); font-size: 12px; margin: 5px 0; }
+.pf2e-rune-browser .rb-price { color: var(--rb-gold); white-space: nowrap; }
+.pf2e-rune-browser .rb-excerpt { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; color: #bdbab5; font-size: 12px; }
+.pf2e-rune-browser .rb-details { padding: 22px 26px; overflow-y: auto; min-width: 0; scrollbar-width: thin; }
+.pf2e-rune-browser .rb-detail-heading h2 { margin-top: 5px; overflow-wrap: anywhere; }
+.pf2e-rune-browser .rb-stats { display: grid; grid-template-columns: 110px minmax(145px, 1fr); gap: 8px; margin: 12px 0 10px; }
+.pf2e-rune-browser .rb-stats > div { min-height: 54px; padding: 7px 10px; background: var(--rb-panel); border: 1px solid var(--rb-line); border-radius: 5px; }
+.pf2e-rune-browser .rb-stats span { display: block; font-size: 11px; color: var(--rb-muted); }
+.pf2e-rune-browser .rb-stats strong { font-size: 17px; font-weight: 600; color: var(--rb-gold); }
+.pf2e-rune-browser .rb-traits { display: flex; flex-wrap: wrap; gap: 5px; }
+.pf2e-rune-browser .rb-traits span { border: 1px solid #685443; background: #332924; padding: 2px 8px; border-radius: 3px; font-size: 11px; color: #e3cbb0; }
+.pf2e-rune-browser .rb-description { line-height: 1.65; color: #dedbd5; overflow-wrap: anywhere; user-select: text; }
+.pf2e-rune-browser .rb-description p { margin: 0 0 12px; }
+.pf2e-rune-browser .rb-description a { color: #edd2a2; }
+.pf2e-rune-browser .rb-description .content-link, .pf2e-rune-browser .rb-description .inline-roll { color: #eee2cc; background: #373737; border-color: #686057; }
+.pf2e-rune-browser .rb-source { background: transparent; border: 1px solid var(--rb-line); border-radius: 5px; margin-top: 16px; padding: 8px 12px; height: auto; font-size: 12px; }
+.pf2e-rune-browser .rb-empty { color: var(--rb-muted); padding: 20px 12px; }
+.pf2e-rune-browser .rb-footer { display: flex; gap: 9px; align-items: center; border-top: 1px solid var(--rb-line); padding: 14px 22px; background: #202327; }
+.pf2e-rune-browser .rb-footer > span { flex: 1; font-size: 11px; color: var(--rb-muted); }
+.pf2e-rune-browser .rb-footer button { width: auto; padding: 8px 13px; height: auto; border-radius: 5px; white-space: nowrap; border: 1px solid #61584b; background: transparent; }
+.pf2e-rune-browser .rb-footer .rb-apply { background: var(--rb-gold); color: #211b14; border-color: var(--rb-gold); font-weight: 650; }
+.pf2e-rune-browser button:disabled { cursor: not-allowed; opacity: .45; }
+.rb-slot { flex: 1; min-width: 0; }
+.rb-slot .rb-slot-button { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; width: 100%; height: auto; min-height: 42px; padding: 6px 30px 6px 9px; line-height: 1.3; text-align: left; white-space: normal; background: #352d24; border: 1px solid #a18458; border-radius: 5px; color: #eee4d2; }
+.rb-slot .rb-slot-button small { color: #d5be95; font-size: 10px; }
+.rb-slot .rb-slot-button i { position: absolute; right: 10px; top: 14px; color: #d5be95; }
+.rb-slot .rb-native { font-size: 10px; margin-top: 3px; }
+.rb-slot .rb-native summary { cursor: pointer; opacity: .7; }
+.rb-slot .rb-native select { width: 100%; }
+@media (max-width: 720px) {
+  .pf2e-rune-browser { min-width: 360px; }
+  .pf2e-rune-browser .rb-filters { grid-template-columns: 1fr 1fr; padding: 10px 14px; }
+  .pf2e-rune-browser .rb-heading { padding: 8px 14px; }
+  .pf2e-rune-browser .rb-details { padding: 14px; }
+  .pf2e-rune-browser .rb-stats { gap: 5px; }
+  .pf2e-rune-browser .rb-stats > div { padding: 8px; }
+  .pf2e-rune-browser .rb-footer { padding: 10px; flex-wrap: wrap; }
+  .pf2e-rune-browser .rb-footer > span { flex-basis: 100%; }
+}

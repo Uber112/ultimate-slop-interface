@@ -1,0 +1,67 @@
+.ats .window-content { min-height: 0; padding: .65rem; overflow: auto; container-type: inline-size; }
+.ats-layout { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: .8rem; }
+@container (max-width: 36rem) {
+  .ats-layout { grid-template-columns: minmax(0, 1fr); }
+  .ats-layout .ats-grid { max-height: 15rem; }
+}
+.ats-browser, .ats-editor { display: flex; flex-direction: column; gap: .5rem; min-width: 0; min-height: 0; }
+.ats-browser input, .ats-editor select { width: 100%; }
+.ats-nav, .ats-actions, .ats-modes { display: flex; align-items: center; gap: .35rem; }
+.ats-modes { margin-bottom: .65rem; }
+.ats-modes button[aria-pressed="true"] { border-color: var(--color-border-highlight, #ff6400); }
+.ats-editor[hidden], .ats-map img[hidden], .ats-browser input[hidden] { display: none; }
+.ats-map img { width: 100%; max-height: min(28rem, 55vh); object-fit: contain; }
+.ats-editor hr { margin: .15rem 0; }
+.ats-nav button { flex: 0 0 auto; }
+.ats-path { flex: 1; min-width: 0; overflow-wrap: anywhere; font-size: .85em; }
+.ats-grid { flex: 1; min-height: 8rem; max-height: 29rem; overflow: auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(6.25rem, 1fr)); align-content: start; gap: .35rem; }
+.ats-grid button { height: auto; min-height: 3rem; flex-direction: column; padding: .2rem; line-height: 1.2; overflow-wrap: anywhere; }
+.ats-grid button[hidden] { display: none; }
+.ats-grid img { width: 100%; height: 5rem; object-fit: contain; border: 0; }
+.ats-editor { align-items: stretch; }
+.ats-editor canvas { display: block; align-self: center; width: min(100%, 19rem, 42vh); height: auto; touch-action: none; cursor: grab; background: repeating-conic-gradient(#454954 0% 25%, #626775 0% 50%) 50% / 20px 20px; }
+.ats-editor canvas:active { cursor: grabbing; }
+.ats-editor p { margin: 0; font-size: .85em; }
+.ats-editor label { display: grid; grid-template-columns: 7rem minmax(0, 1fr); align-items: center; gap: .4rem; }
+.ats-scale-controls { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: .35rem; }
+.ats-scale-controls label { min-width: 0; }
+.ats-scale-controls input { width: 100%; min-width: 0; }
+.ats-scale-controls button { font-size: .85em; }
+.ats-scale-value { font-variant-numeric: tabular-nums; font-size: .85em; }
+.ats-actions button { flex: 1; }
+.directory .directory-header > .ats-launch { margin: 0 8px; width: auto; align-self: stretch; font-size: var(--font-size-13); }
+
+/* Keep native FilePicker parts in their original DOM locations so partial
+   renders, folder navigation, uploads and display modes continue to work. */
+.ats-picker {
+  width: min(var(--ats-picker-width, 1200px), calc(100vw - 24px)) !important;
+  min-width: min(900px, calc(100vw - 24px));
+  max-width: calc(100vw - 24px);
+  max-height: calc(100vh - 24px);
+  container-type: inline-size;
+}
+.ats-picker .window-content {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(20rem, .72fr);
+  gap: .75rem; align-content: start; overflow-y: auto;
+}
+.ats-picker .window-content > * { grid-column: 1; min-width: 0; }
+.ats-picker .window-content > .ats-picker-editor {
+  grid-column: 2; grid-row: 1 / span 10;
+  padding-left: .75rem; border-left: 1px solid var(--color-border-light-primary, #665542);
+}
+.ats-picker-editor h3 { margin: 0; text-align: center; }
+.ats-picker-editor canvas { width: min(100%, 24rem, 46vh); }
+.ats-picker-editor select { width: 100%; }
+.ats-picker-editor input[type="range"] { min-width: 0; width: 100%; }
+.ats-picker-editor input[type="checkbox"] { justify-self: start; }
+.ats-picker-status { overflow-wrap: anywhere; min-height: 2em; opacity: .8; }
+.ats-picker .body[data-files] { max-height: 24rem; min-height: 10rem; }
+.ats-picker .body[data-files] > ul { min-width: 0; }
+.ats-picker .body[data-files] li[data-path] { overflow-wrap: anywhere; word-break: normal !important; }
+@container (max-width: 760px) {
+  .ats-picker .window-content { grid-template-columns: minmax(0, 1fr); }
+  .ats-picker .window-content > .ats-picker-editor {
+    grid-column: 1; grid-row: auto; padding: .75rem 0 0;
+    border-left: none; border-top: 1px solid var(--color-border-light-primary, #665542);
+  }
+}

@@ -1,0 +1,21 @@
+#dusk-root .usi-gm-dice{display:grid;grid-template-columns:1fr 37px;gap:3px;height:29px}
+#dusk-root .usi-gm-dice button{width:100%;margin:0;padding:0;min-width:0;height:100%;font:bold 12px "USI Lining Digits",Georgia;color:var(--gold)}
+#dusk-root .usi-gm-idle{position:absolute;bottom:10px;left:calc((100% - var(--right,48px))/2);transform:translateX(-50%);pointer-events:auto}
+#dusk-root [data-k="gm:menu"]{color:#f5dc9a;border-color:#967a46;background:linear-gradient(#493a22,#231e16);font:bold 13px "USI Lining Digits",Georgia}
+#dusk-root [data-k="gm:menu"]:hover{border-color:#f6cb73;box-shadow:0 0 6px #efa74066}
+#dusk-root .usi-gm-idle>button{padding:5px 16px}
+#dusk-root .usi-gm-menu{position:absolute;bottom:calc(100% + 8px);right:0;pointer-events:auto;z-index:6;display:grid;gap:4px;width:min(254px,90vw);border:1px solid #aa905c;background:linear-gradient(145deg,#222c2a,#131617);padding:10px;box-shadow:inset 0 0 0 3px #151717,inset 0 0 0 4px #635238,0 6px 20px #000b;border-radius:7px}
+#dusk-root .usi-gm-idle .usi-gm-menu{right:50%;transform:translateX(50%)}
+#dusk-root .usi-gm-menu header{display:flex;align-items:center;justify-content:space-between;font:bold 16px "USI Lining Digits",Georgia;color:var(--gold);padding:0 0 5px 5px}
+#dusk-root .usi-gm-menu header button{width:23px;margin:0;padding:0;height:23px}
+#dusk-root .usi-gm-menu>button{display:grid;grid-template-columns:18px 1fr auto;align-items:center;gap:7px;text-align:left;width:100%;height:32px;padding:4px 8px;margin:0;font:600 13px "Segoe UI"}
+#dusk-root .usi-gm-menu small{font-size:11px;color:#c5b99c}
+#dusk-root .usi-gm-menu [data-k="gm:tokens"]{margin-top:5px}
+#dusk-root .usi-gm-menu :is([data-k="gm:tokens"],[data-k="gm:maps"]){border-color:#457870;background:linear-gradient(#214a45,#152e2c)}
+#dusk-root .usi-gm-menu>button:hover{border-color:#73cdba;color:#fff}
+#aqd-overlay .usi-open-studio{width:auto;margin:0 8px 0 auto;padding:0 10px;white-space:nowrap;color:#f4dfad;border:1px solid #65978c;border-radius:5px;background:linear-gradient(#214a45,#152e2c);font:600 13px "USI Lining Digits",Georgia}
+#aqd-overlay .usi-open-studio:hover{border-color:#94edd8}
+#aqd-overlay .aqd-brand{min-width:0}
+#aqd-overlay .aqd-brand div{min-width:0}
+#aqd-overlay .aqd-brand div span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#usi-token-studio .ats-modes button[aria-pressed=true]{background:#204944;color:#f4dfad;border-color:#65c6b7}

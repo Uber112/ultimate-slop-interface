@@ -1,0 +1,573 @@
+{
+  "USIWallet": {
+    "title": "Wallet",
+    "hint": "View and edit currency",
+    "pp": "Platinum",
+    "gp": "Gold",
+    "sp": "Silver",
+    "cp": "Copper",
+    "total": "Total"
+  },
+  "USIStudio": {
+    "Title": "Token Studio",
+    "OpenHint": "Open the world image browser and token editor.",
+    "Up": "Up",
+    "Refresh": "Refresh",
+    "Search": "Filter this folder",
+    "Folder": "Folder",
+    "Select": "Select",
+    "Upload": "Upload image",
+    "Preview": "Token preview",
+    "MoveHint": "Drag the image to reposition it. Use the mouse wheel or slider to zoom. Arrow keys also move the image.",
+    "Frame": "Frame",
+    "Zoom": "Portrait zoom",
+    "CreatureSize": "Creature size",
+    "TokenScale": "Scene token scale",
+    "DefaultValue": "Default",
+    "ResetTokenScale": "Auto",
+    "Size_tiny": "Tiny",
+    "Size_sm": "Small",
+    "Size_med": "Medium",
+    "Size_lg": "Large",
+    "Size_huge": "Huge",
+    "Size_grg": "Gargantuan",
+    "Reset": "Reset crop",
+    "Actor": "Actor",
+    "ChooseActor": "Choose an NPC or actor",
+    "Download": "Download WebP",
+    "Assign": "Assign token",
+    "Loading": "Loading…",
+    "Empty": "This folder has no images or subfolders.",
+    "BrowseError": "Could not browse this folder.",
+    "ImageError": "Could not open the image.",
+    "FrameError": "Could not load the frame.",
+    "ActionError": "The operation could not be completed.",
+    "EncodeError": "Could not encode the WebP.",
+    "UploadError": "Foundry did not return an uploaded file path.",
+    "Unsupported": "Choose a supported image file.",
+    "ActorMissing": "The selected actor is unavailable or cannot be edited.",
+    "AssignError": "The image was uploaded, but the prototype token could not be updated. Saved file:",
+    "Assigned": "Prototype token assigned to {name}.",
+    "Frame_none": "No frame",
+    "Frame_blue": "Blue · Benjosity 8",
+    "Frame_green": "Green · Benjosity 5",
+    "Frame_black": "Black · Benjosity",
+    "Frame_orange4": "Orange · Benjosity 4",
+    "Frame_orange5": "Orange · Benjosity 5",
+    "Frame_drehatlas": "Black · Drehatlas",
+    "ActorMode": "Actors and tokens",
+    "MapMode": "Maps",
+    "MapStudio": "Create a scene from a map",
+    "ActorName": "New actor name",
+    "ActorType": "Actor type",
+    "ActorFolder": "Actor folder",
+    "FolderRoot": "No folder",
+    "FolderMissing": "The selected folder is no longer available. Select a folder again.",
+    "Type_character": "Player character",
+    "Type_npc": "Non-player character (NPC)",
+    "Type_familiar": "Familiar",
+    "Type_companion": "Companion",
+    "CreateActor": "Create actor with token",
+    "ActorDetails": "Enter a name and select a supported actor type.",
+    "ActorUpdateCancelled": "Foundry cancelled the actor operation.",
+    "CreateError": "The token was saved, but the actor could not be created. Saved file:",
+    "Created": "Created actor “{name}” with a token.",
+    "SceneName": "Scene name",
+    "SceneFolder": "Scene folder",
+    "NewScene": "New scene",
+    "GroundLevel": "Main level",
+    "CreateScene": "Create scene",
+    "SceneCancelled": "Foundry cancelled scene creation.",
+    "SceneCreated": "Created scene “{name}”.",
+    "PickerEditor": "Token editor",
+    "PickerHint": "Select an image on the left to preview it.",
+    "CircularCrop": "Circular crop",
+    "PickerApply": "Apply token",
+    "PickerTargetHint": "The image is returned to the portrait or token field you opened. Save that sheet afterwards if it requires saving.",
+    "PickerWidth": "Window width"
+  },
+  "USIDirectory": {
+    "Title": "Quick Directory",
+    "Subtitle": "Actors, scenes, and items without the extra clicks",
+    "Actors": "Actors",
+    "Scenes": "Scenes",
+    "Scene": "Scene",
+    "Items": "Items",
+    "Item": "Item",
+    "SearchActors": "Search actors by name, type, or folder...",
+    "SearchScenes": "Search scenes by name or folder...",
+    "SearchItems": "Search items by name, type, or folder...",
+    "ClearSearch": "Clear search",
+    "View": "View",
+    "Grid": "Grid",
+    "List": "List",
+    "TileSize": "Tile size",
+    "Library": "Directory",
+    "All": "All",
+    "AllActors": "All actors",
+    "AllScenes": "All scenes",
+    "AllItems": "All items",
+    "Favorites": "Favorites",
+    "Recent": "Recent",
+    "Folders": "Folders",
+    "NoFolders": "No folders yet",
+    "Unfiled": "Without folder",
+    "DropHere": "Drop here",
+    "ExpandFolder": "Expand folder",
+    "CollapseFolder": "Collapse folder",
+    "ResizeSidebar": "Drag to resize the folder catalog",
+    "ResizeWindow": "Drag to resize the directory window",
+    "CannotMove": "You do not have permission to move this document.",
+    "MoveFailed": "Could not move the document to that folder.",
+    "Results": "Found: {count}",
+    "OpenActor": "Open actor sheet",
+    "OpenItem": "Open item sheet",
+    "ChangeImage": "Change image",
+    "CannotChangeImage": "You do not have permission to change this image.",
+    "ImageChangeFailed": "Could not change the image.",
+    "FilePickerUnavailable": "Could not open the Foundry file picker.",
+    "ViewScene": "View scene",
+    "ActivateScene": "Activate for everyone",
+    "ConfigureScene": "Configure scene",
+    "Active": "Active",
+    "Viewing": "Viewing",
+    "AddFavorite": "Add to favorites",
+    "RemoveFavorite": "Remove from favorites",
+    "NothingFound": "Nothing found",
+    "TryAnotherSearch": "Try another search or choose a different folder.",
+    "ToggleHint": "open / close",
+    "Close": "Close",
+    "Keybindings": {
+      "ActorsName": "Open quick Actor directory",
+      "ActorsHint": "Opens the searchable Actor directory.",
+      "ScenesName": "Open quick Scene directory",
+      "ScenesHint": "Opens the Scene directory with search and previews.",
+      "ItemsName": "Open quick Item directory",
+      "ItemsHint": "Opens the searchable Item directory."
+    }
+  },
+  "EquipmentBrowser": {
+    "Slots": {
+      "ring": "Rings",
+      "L": "Left hand",
+      "R": "Right hand",
+      "armor": "Armor",
+      "headwear": "Head",
+      "amulet": "Amulet",
+      "necklace": "Necklace",
+      "cloak": "Cloak",
+      "eyepiece": "Eyes",
+      "gloves": "Gloves",
+      "belt": "Belt",
+      "shoes": "Footwear",
+      "bracers": "Bracers",
+      "magic": "Invested items"
+    },
+    "ClearSlot": "Clear slot filter",
+    "Title": "Equipment Catalog",
+    "Open": "Equipment Catalog",
+    "NavigatorHint": "Equipment Catalog. Shift-click opens the original browser",
+    "Eyebrow": "Pathfinder Second Edition",
+    "Heading": "Equipment Catalog",
+    "Refresh": "Rebuild index",
+    "Search": "Search",
+    "SearchHint": "Name, description, trait, spell…",
+    "EquipmentMode": "Equipment",
+    "ConsumableMode": "Consumables",
+    "EquipmentProperties": "Equipment filters",
+    "ConsumableProperties": "Consumable filters",
+    "ConsumableCategory": "Consumable type",
+    "LevelRange": "Level",
+    "PriceRangeGP": "Price (gp)",
+    "MinimumShort": "Min",
+    "MaximumShort": "Max",
+    "MinLevel": "Minimum level",
+    "MaxLevel": "Maximum level",
+    "MinPriceGP": "Minimum price (gp)",
+    "MaxPriceGP": "Maximum price (gp)",
+    "ItemType": "Item type",
+    "Rarity": "Rarity",
+    "Trait": "Trait",
+    "Source": "Source",
+    "Usage": "Usage",
+    "Invested": "Invested",
+    "Worn": "Worn",
+    "Held": "Held",
+    "Carried": "Carried",
+    "Attached": "Attached",
+    "All": "All",
+    "Any": "Any",
+    "AnyBonus": "Any",
+    "SkillBonus": "Bonus to skill",
+    "AnySkill": "Any skill",
+    "Function": "Function",
+    "AllFunctions": "All functions",
+    "ActivationCost": "Activation cost",
+    "AdditionalFilters": "Additional filters",
+    "BonusType": "Bonus type",
+    "MinBonus": "Min. bonus",
+    "Reset": "Clear filters",
+    "BonusItem": "Item",
+    "BonusStatus": "Status",
+    "BonusCircumstance": "Circumstance",
+    "Sort": "Sort",
+    "SortAscending": "Ascending",
+    "SortDescending": "Descending",
+    "Level": "Level",
+    "Name": "Name",
+    "Price": "Price",
+    "ShowMore": "Show more",
+    "Loading": "Loading…",
+    "LoadingPacks": "Loading packs",
+    "Analyzing": "Analyzing items",
+    "LoadError": "Could not build the equipment index.",
+    "SelectItem": "Select an item to read its description.",
+    "NoResults": "No items match these filters.",
+    "NoDescription": "No description",
+    "OpenForDescription": "Select the item to load its translated description.",
+    "Description": "Description",
+    "DescriptionError": "Could not prepare the description.",
+    "OriginalName": "Original name",
+    "OpenItem": "Open original item",
+    "DetectedFunctions": "Detected functions",
+    "NoFunctions": "No structured functions detected",
+    "FromRules": "Confirmed by PF2e data",
+    "FromDescription": "Inferred from the item description",
+    "Cart": "Cart",
+    "CartHint": "Check the items you want and choose how to add them to inventory.",
+    "CartEmpty": "The cart is empty.",
+    "AddToCart": "Add to cart",
+    "AddedToCart": "{name}: added to cart.",
+    "Recipient": "Recipient",
+    "NoRecipients": "No available actors",
+    "SelectAll": "Select all",
+    "Total": "Total",
+    "Quantity": "Qty",
+    "NoPrice": "Price unavailable",
+    "RemoveFromCart": "Remove from cart",
+    "SelectItemForCart": "Select: {name}",
+    "SelectedCount": "Selected lines: {count}",
+    "AddFree": "Add for free",
+    "BuySelected": "Buy selected",
+    "Close": "Close",
+    "AddedFreeSuccess": "Items added for free: {count}.",
+    "PurchaseSuccess": "Purchased lines: {count}. Paid: {price}.",
+    "INVALID_ACTOR": "Select an available actor.",
+    "EMPTY_CART": "No cart items are selected.",
+    "PRICE_MISSING": "A selected item has no price. It can be added for free.",
+    "ITEM_LOAD_FAILED": "Could not load one of the items.",
+    "NOT_ENOUGH_MONEY": "The actor does not have enough money.",
+    "CHECKOUT_FAILED": "Could not add the items to inventory.",
+    "Perception": "Perception",
+    "ArmorClass": "Armor Class",
+    "AllSaves": "All saves",
+    "Fortitude": "Fortitude",
+    "Reflex": "Reflex",
+    "Will": "Will",
+    "Attacks": "Attacks",
+    "Damage": "Damage",
+    "AllSpeeds": "All speeds",
+    "LandSpeed": "Land Speed",
+    "FlySpeed": "Fly Speed",
+    "SwimSpeed": "Swim Speed",
+    "ClimbSpeed": "Climb Speed",
+    "BurrowSpeed": "Burrow Speed",
+    "Resistances": "Resistances",
+    "Immunities": "Immunities",
+    "Weaknesses": "Weaknesses",
+    "HitPoints": "Hit Points",
+    "TemporaryHP": "Temporary HP",
+    "Senses": "Senses",
+    "GrantedSpell": "Granted spell or cantrip",
+    "HasActivation": "Has activation",
+    "Activation": "Activation",
+    "Action1": "1 action",
+    "Action2": "2 actions",
+    "Action3": "3 actions",
+    "Actionreaction": "Reaction",
+    "Actionfree": "Free action",
+    "gp": "gp",
+    "sp": "sp",
+    "cp": "cp",
+    "pp": "pp",
+    "Settings": {
+      "IncludeAllPacks": {
+        "Name": "Include all Item compendiums",
+        "Hint": "Index physical items from every enabled Item compendium. Disable to use only the standard PF2e equipment compendium."
+      }
+    }
+  },
+  "RuneBrowser": {
+    "NoSlot": "No property rune slots available. Check the potency rune and item restrictions.",
+    "Title": "Property runes",
+    "Weapon": "Weapon",
+    "Armor": "Armor",
+    "Search": "Search",
+    "SearchHint": "Name, effect, trait…",
+    "MaxLevel": "Max. level",
+    "MaxPrice": "Max. price, gp",
+    "Rarity": "Rarity",
+    "All": "Any",
+    "Runes": "Rune list",
+    "Sort": "Sort",
+    "name": "Name",
+    "level": "Level",
+    "price": "Price",
+    "Description": "Rune description",
+    "Level": "Level",
+    "Price": "Price",
+    "GP": "gp",
+    "Installed": "Installed",
+    "PropertyRune": "Property rune",
+    "WhatItDoes": "What this rune does",
+    "Apply": "Apply rune",
+    "Remove": "Remove rune",
+    "OpenSource": "Open rune item",
+    "ApplyHint": "Changes this slot. Does not deduct currency.",
+    "ReadOnly": "Read only: this slot cannot currently be changed.",
+    "Choose": "Choose a rune",
+    "BrowseHint": "Level, price and description",
+    "Native": "Original list",
+    "Loading": "Loading description…",
+    "SelectToRead": "Select this rune to read its description.",
+    "NoResults": "No runes found. Try changing your search or filters.",
+    "MissingDescription": "This rune was not found in the installed PF2e compendium. It may be a legacy or custom rune. Any level and price displayed come from the module reference data.",
+    "DescriptionError": "Could not load the compendium description.",
+    "Retry": "Retry",
+    "Error": "Could not open the rune browser. You can use the original list on the item sheet.",
+    "Stale": "The item or slot permissions have changed. Close the browser and reopen it from the item sheet.",
+    "Setting": "Readable rune picker",
+    "SettingHint": "Show a rune browser with prices, levels and descriptions on weapon and armor sheets."
+  },
+  "USIMagic": {
+    "invested": "Invested",
+    "equipped": "Equipped",
+    "stored": "Stored",
+    "investedFull": "Invested",
+    "equippedFull": "Equipped without investment",
+    "storedFull": "In rack only · Not equipped",
+    "active": "Invested",
+    "spent": "Spent",
+    "hint": "Drop any item here. Right-click to remove.",
+    "remove": "Right-click to remove from the rack",
+    "takeOff": "Right-click to put away",
+    "uninvest": "Right-click to put away · Investment spent until daily preparations"
+  },
+  "USIStore": {
+    "shop": "Shop",
+    "browse": "Browse equipment and buy items",
+    "runes": "Runes",
+    "choose": "Browse property runes",
+    "slot": "Rune slot",
+    "token": "Token",
+    "select": "Choose recipient"
+  },
+  "USIOptions": {
+    "name": "Interface and controls",
+    "label": "Configure USI",
+    "hint": "Personal HUD, sheet, roll and scale options. Changing features reloads this page.",
+    "title": "Ultimate Slop Interface · Features",
+    "search": "Search settings…",
+    "scale": "Scale",
+    "save": "Save and reload",
+    "cancel": "Cancel",
+    "reset": "Reset section",
+    "empty": "No results. Try another word.",
+    "local": "Feature settings apply in this browser. Scale is saved separately.",
+    "reload": "Unsaved changes. Saving will reload this page.",
+    "error": "Could not save your settings. Try again.",
+    "needsHud": "Enable the bottom HUD first.",
+    "items": {
+      "theme": {
+        "name": "Foundry appearance",
+        "hint": "Apply the module theme to chat and the sidebar."
+      },
+      "rollDialogs": {
+        "name": "Roll dialogs · Preview",
+        "hint": "Tint PF2e save, skill, attack and damage dialogs to match the actor."
+      },
+      "journal": {
+        "name": "Human Fighter Journal",
+        "hint": "Show stories in empty detail panels. Turning this off keeps your progress."
+      },
+      "picker": {
+        "name": "Actor picker",
+        "hint": "Alt + Shift + D opens the actor picker."
+      },
+      "sheetLink": {
+        "name": "Native sheet shortcut",
+        "hint": "Add a shortcut to USI in the PF2e sheet header."
+      },
+      "undo": {
+        "name": "Undo button",
+        "hint": "Undo supported actions performed through this module."
+      },
+      "hud": {
+        "name": "Bottom HUD",
+        "hint": "Show the actor HUD. Alt + D temporarily hides it."
+      },
+      "hotbar": {
+        "name": "Hide Foundry hotbar",
+        "hint": "Only while the USI HUD is visible."
+      },
+      "tips": {
+        "name": "HUD tooltips",
+        "hint": "Show details when hovering over a slot."
+      },
+      "dice": {
+        "name": "Dice roller",
+        "hint": "Open the roller from the HUD. The illustrated or Dice So Nice view is saved separately."
+      },
+      "pages": {
+        "name": "Custom pages",
+        "hint": "Create layouts and switch pages with Ctrl + 1–9."
+      },
+      "layoutSync": {
+        "name": "Layout sync",
+        "hint": "Save HUD layouts to the player profile for other browsers."
+      },
+      "toggles": {
+        "name": "Ability toggles",
+        "hint": "Show toggled abilities and stances."
+      },
+      "section-basic": {
+        "name": "Actions",
+        "hint": "Basic and pinned actions."
+      },
+      "section-feat": {
+        "name": "Abilities and strikes",
+        "hint": "Weapon strikes and character abilities."
+      },
+      "section-spell": {
+        "name": "Spells",
+        "hint": "Shown when the actor has spell groups."
+      },
+      "section-gear": {
+        "name": "Items",
+        "hint": "Quick access to carried items."
+      },
+      "macros": {
+        "name": "Macros",
+        "hint": "Macro section and tools."
+      },
+      "character": {
+        "name": "Character tab",
+        "hint": "Open USI by double-clicking an owned token. Alt + double-click opens PF2e."
+      },
+      "bag": {
+        "name": "Inventory",
+        "hint": "Equipment, backpacks and vehicle cargo."
+      },
+      "book": {
+        "name": "Spellbook",
+        "hint": "Spellbook, rituals and activations."
+      },
+      "level": {
+        "name": "Advancement",
+        "hint": "Feat choices and level progression."
+      },
+      "glow": {
+        "name": "Pending choices",
+        "hint": "Highlight pending character and familiar choices."
+      },
+      "edit": {
+        "name": "Manual editing",
+        "hint": "Expose manual stat editing controls."
+      },
+      "healthInput": {
+        "name": "HP input",
+        "hint": "Type current and temporary HP directly."
+      },
+      "checks": {
+        "name": "Click to roll",
+        "hint": "Roll checks from sheet statistics and skills."
+      },
+      "weaponSets": {
+        "name": "Weapon sets",
+        "hint": "Swap equipment with the I, II and III buttons."
+      },
+      "search": {
+        "name": "Keyword search",
+        "hint": "Find entries by text."
+      },
+      "topics": {
+        "name": "Keyword filters",
+        "hint": "Narrow results by selected traits."
+      },
+      "follow": {
+        "name": "Follow selection",
+        "hint": "Switch the HUD to the selected token."
+      },
+      "portraits": {
+        "name": "Hover portrait",
+        "hint": "Show a portrait when hovering over a token."
+      },
+      "frames": {
+        "name": "Health frame",
+        "hint": "Show HP and temporary HP around the HUD portrait."
+      },
+      "pets": {
+        "name": "Familiars",
+        "hint": "Enable the familiar HUD, sheet and ability picker."
+      },
+      "tracker": {
+        "name": "Initiative strip",
+        "hint": "Display combatants in initiative order."
+      },
+      "rings": {
+        "name": "Turn markers",
+        "hint": "Mark the current and next combatants beneath their tokens."
+      },
+      "turns": {
+        "name": "Turn controls",
+        "hint": "End and delay turn buttons."
+      },
+      "counter": {
+        "name": "Action counter",
+        "hint": "Display remaining actions."
+      },
+      "map": {
+        "name": "Multiple attack penalty",
+        "hint": "Track successive attacks during a turn."
+      },
+      "slots": {
+        "name": "Spell slots",
+        "hint": "Display remaining spell slots by rank."
+      },
+      "movement": {
+        "name": "Movement",
+        "hint": "Track the distance moved in combat."
+      },
+      "stances": {
+        "name": "Stance cleanup",
+        "hint": "Clear stances automatically when combat ends."
+      },
+      "gm": {
+        "name": "GM menu",
+        "hint": "Show available GM tools in the HUD menu."
+      },
+      "directories": {
+        "name": "Quick directories",
+        "hint": "F2–F4 open actor, scene and item directories."
+      },
+      "studio": {
+        "name": "Token and Map Studio",
+        "hint": "Create and configure tokens and maps."
+      },
+      "imageEditor": {
+        "name": "Image editor",
+        "hint": "Add editing tools to the image picker."
+      }
+    },
+    "groups": {
+      "general": "General",
+      "hud": "Bottom HUD",
+      "slots": "HUD sections",
+      "sheet": "Character sheet",
+      "tokens": "Tokens",
+      "battle": "Combat",
+      "gm": "Game Master"
+    },
+    "sessionScale": "Scale applied for this session only."
+  }
+}

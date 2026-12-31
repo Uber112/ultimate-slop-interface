@@ -1,0 +1,76 @@
+.roll-modifiers-dialog.usi-roll {
+  --gold:#e4c487;
+  --ink:#eee3d1;
+  --line:#ad8c594d;
+  --wash:color-mix(in srgb,var(--usi-roll-tint) 62%,#15110f);
+  --light:color-mix(in srgb,var(--usi-roll-tint) 49%,#ffe8ae);
+  --face:Georgia,"Times New Roman",serif;
+  color-scheme:dark;
+  background:linear-gradient(125deg,#251f1b,#100f0e 50%);
+  border:1px solid #977749;
+  outline:1px solid #0a0806;
+  box-shadow:inset 0 0 0 3px #100e0b,inset 0 0 0 4px #ac895141,0 12px 32px #000b;
+  border-radius:9px;
+  color:var(--ink);
+  max-width:calc(100vw - 8px);
+  &.usi-roll-classic {--wash:#18312e;--light:#89d6c6;--face:var(--font-primary,Arial,sans-serif)}
+  & .window-header {
+    background:linear-gradient(100deg,var(--wash),#161310 90%);
+    margin:4px 4px 0;padding:0 12px 0 9px;
+    min-height:46px;line-height:1.2;flex:0 0 auto;align-items:center;
+    border:0;border-bottom:1px solid var(--line);border-radius:5px 5px 0 0;box-shadow:none;
+    color:var(--gold);gap:8px;
+  }
+  & .window-header::before {
+    content:"";flex:none;width:32px;height:34px;
+    background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 44' fill='none' stroke='%23e4c487' stroke-width='1.3' stroke-linejoin='round'%3E%3Cpath d='M20 2 38 12 38 32 20 42 2 32 2 12Z M20 2 20 10 2 12 9 29 2 32 M38 12 20 10 9 29 31 29 20 10 M38 12 31 29 38 32 M9 29 20 42 31 29'/%3E%3Cpath fill='%23f8db97' stroke='none' d='M20 16 21 21 25 22 21 23 20 27 19 23 15 22 19 21Z'/%3E%3C/svg%3E");
+  }
+  & .window-header .window-title {font: bold 17px/1.2 var(--face);color:var(--ink);text-shadow:0 1px 3px #000;margin:0;white-space:normal;overflow-wrap:anywhere;padding-block:6px;flex:1}
+  & .window-header .header-button {color:var(--gold);font-size:12px}
+  & .window-content {background:radial-gradient(ellipse at top left,color-mix(in srgb,var(--wash) 55%,transparent),transparent 72%),#100f0e;color:var(--ink);border:0;border-image:none;padding:11px 13px 13px;margin:0 4px 4px;box-shadow:none;overflow:auto;scrollbar-color:#826847 transparent;scrollbar-width:thin}
+  & form.check-modifiers-content {font:14px/1.3 var(--face);color:var(--ink);height:auto;min-width:0;display:block}
+  & hr {height:1px;border:0;background:linear-gradient(90deg,transparent,var(--line) 15% 85%,transparent);margin:10px 0}
+  & .dialog-row {padding:6px 5px;gap:6px;border-color:#cfaa641d;overflow-wrap:anywhere;line-height:1.2;min-height:33px}
+  & .dialog-row.header {color:var(--gold);min-height:22px;padding:0 5px 6px;font:bold 13px var(--face)}
+  & .dialog-row .type {flex-basis:30%;font-size:12px;text-align:center;text-transform:none}
+  & .dialog-row .type .tag {display:inline-block;background:#ffffff06;color:#c9bca6;padding:3px 5px;border:1px solid #c7a77030;box-shadow:none;letter-spacing:normal;text-transform:none;font:12px/1.1 Arial,sans-serif;white-space:normal;max-width:100%}
+  & .dialog-row .value {color:var(--light);font:bold 16px var(--face);font-variant-numeric:tabular-nums}
+  & .dialog-row .exclude {flex:0 0 40px;text-align:right}
+  & :is(.modifier-container,.substitutions) {background:#08070650;border:1px solid #cfaa642d;border-radius:4px}
+  & :is(.modifier-container,.substitutions) .dialog-row {border-color:#cfaa6426}
+  & .dialog-row:not(.off):hover {background:#ebc88709}
+  & .dialog-row.off {text-decoration:none}
+  & .dialog-row.off > :not(.exclude) {filter:opacity(.57)}
+  & .dialog-row.off > .exclude:not(.off) {filter:none}
+  & .toggle {width:35px;height:18px;border:1px solid #716147;background:#161412;box-shadow:inset 0 1px 3px #0008;box-sizing:border-box}
+  & .toggle:has(input:checked) {background:var(--wash);border-color:var(--light)}
+  & .toggle::before,& .toggle::after {content:none}
+  & .toggle .widget {pointer-events:none;right:2px;top:2px;height:12px;width:12px;background:var(--light);border-radius:50%;transition:right .13s}
+  & .toggle input[type=checkbox]:not(:checked)+.widget {right:19px;background:#a49a87}
+  & .toggle input[type=checkbox],& .roll-twice input[type=radio] {visibility:visible;position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+  & button,& select,& input[type=text],& .roll-mode-panel .roll-mode select {background:linear-gradient(#25211d,#181614);border:1px solid #705c406e;color:var(--ink);border-radius:4px;box-shadow:none;min-width:0;font:13px Arial,sans-serif;margin:0;padding:0 6px;height:30px}
+  & input[type=text] {background:#0e0d0c}
+  & input::placeholder {color:#b4a893}
+  & option {color:#eee3d1;background:#1a1816}
+  & .add-entry-row {display:grid;grid-template-columns:1fr 44px 1.36fr auto;gap:4px;padding-block:3px}
+  &.damage-dialog .add-entry-row {grid-template-columns:repeat(12,minmax(0,1fr))}
+  &.damage-dialog .add-entry-row > * {grid-column:span 5}
+  &.damage-dialog .add-entry-row > :nth-child(2) {grid-column:span 2}
+  &.damage-dialog .add-entry-row > :nth-child(n+4) {grid-column:span 4}
+  & .add-entry-row > * {width:100%;min-width:0}
+  & .add-entry-row button {color:var(--gold);font:bold 12px var(--face);text-transform:none;padding-inline:5px}
+  & .roll-twice {display:grid;grid-template-columns:repeat(3,1fr);gap:4px;align-items:stretch}
+  & .roll-twice label {position:relative;display:grid;place-items:center;min-height:34px;padding:5px 3px;text-align:center;border-radius:4px;border:1px solid var(--line);color:#cdbfa9;background:#ffffff04;font:13px/1.2 var(--face)}
+  & .roll-twice label:has(:checked) {border-color:var(--light);color:#fff2cf;background:linear-gradient(var(--wash),#ffffff08);box-shadow:inset 0 0 8px #fbc96916}
+  & .roll-twice label:has(:checked)::after {content:"";position:absolute;bottom:-3px;left:calc(50% - 3px);width:6px;height:6px;transform:rotate(45deg);background:var(--gold)}
+  & .roll-mode-panel {display:grid;grid-template-columns:minmax(0,1fr);gap:5px;white-space:normal}
+  & .roll-mode-panel .form-group {display:flex;align-items:center;gap:6px;margin:0;justify-content:space-between;width:100%;color:#d4c6b1;font:13px/1.25 Arial,sans-serif}
+  & .roll-mode-panel label {flex:1 1 auto;min-width:0}
+  & .roll-mode-panel .form-fields {flex:0 0 auto;margin:0;display:flex;justify-content:flex-end;align-items:center;max-width:56%}
+  & .roll-mode-panel select {width:100%}
+  & .roll-mode-panel input {accent-color:var(--gold);margin:3px}
+  & button[type=submit] {width:100%;height:auto;min-height:42px;padding:7px;line-height:1.3;white-space:normal;background:linear-gradient(180deg,#b38a452c,transparent),var(--wash);box-shadow:inset 0 0 0 2px #19130e77,inset 0 1px 8px #ffe2a11c;border:1px solid #b59458;color:#ffe4a8;font:bold 17px var(--face);text-shadow:0 1px 2px #080501}
+  & button:hover,& .roll-twice label:hover {border-color:var(--gold);filter:brightness(1.16)}
+  & :is(.toggle,.roll-twice label):focus-within,& :is(button,input[type=text],select):focus-visible {outline:1px solid var(--gold);outline-offset:2px}
+}
+
